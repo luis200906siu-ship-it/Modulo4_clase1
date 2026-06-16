@@ -1,0 +1,8 @@
+Comando uname -a:
+Muestra información del sistema operativo, kernel y arquitectura.
+
+Comando whoami:
+Muestra el usuario actual.
+
+Importancia:
+Permite conocer el entorno del sistema y ayuda en la administración de servidores.
